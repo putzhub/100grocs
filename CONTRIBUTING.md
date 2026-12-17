@@ -12,7 +12,7 @@ The overview below should help you understand how to work through our project to
 
 The following branch structure is the one that should hopefully result in the least amount of headache:
 
-1. The `dev` branch is reserved for production ready, stable code that works. This will pull from `dev` once any issues have been worked out and things are stable.
+1. The `main` branch is reserved for production ready, stable code that works. This will pull from `dev` once any issues have been worked out and things are stable.
 
 2. The `dev` branch is the place where we merge our different fixes, features and other changes once they're completed. **DO NOT DELETE _dev_ WHEN YOU MERGE INTO _main_!**
 
