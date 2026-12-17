@@ -26,9 +26,17 @@ bcrypt, connect-mongo, dotenv, ejs, express, express-flash, express-session, mon
 
 ---
 
-# Install all the dependencies or node packages used for development via Terminal
+# Getting setup
 
-`npm install` 
+1. Setup your mongodb cluster on https://cloud.mongodb.com/
+
+2. Add the connection uri as DB_STRING in the .env file under the config folder (i.e: mongodb+srv://<db_username>:<db_password>@test.mongodb.net/)
+
+3. run `npm install` from the top of this project directory
+
+4. run `npm start` to host the server!
+
+5. Visit localhost:2121 in your browser
 
 ---
 
