@@ -1,10 +1,6 @@
 # Introduction
 
-A Simple ToDo App is built using the MVC Architecture, we have also implemented "authorization" so folx can sign up, customize & personalize the app 
-
----
-
-> Be sure to add that lovely star 😀 and fork it for your own copy
+100grocs is a grocery list app to keep track of what you need at the store!
 
 ---
 
@@ -28,17 +24,17 @@ bcrypt, connect-mongo, dotenv, ejs, express, express-flash, express-session, mon
 
 # Getting setup
 
-1. Create .env in the same folder as .gitignore
+1. Remove the .sample part of the .env.sample filename.
 
-2. Setup your mongodb cluster on https://cloud.mongodb.com/
+2. Setup your mongodb cluster on https://cloud.mongodb.com/ (or host locally)
 
-3. Add the connection uri as DB_STRING in the .env file (place .env in root folder, same level as .gitignore instead of config) (i.e: mongodb+srv://<db_username>:<db_password>@test.mongodb.net/)
+3. Add the connection uri as DB_STRING in the .env file.
 
 4. run `npm install` from the top of this project directory and `npm update` for good measure.
 
 5. run `npm start` to host the server!
 
-6. Visit localhost:2121 in your browser
+6. Visit `localhost:2121` in your browser.
 
 ---
 
