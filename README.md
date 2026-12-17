@@ -28,15 +28,13 @@ bcrypt, connect-mongo, dotenv, ejs, express, express-flash, express-session, mon
 
 # Getting setup
 
-WARNING: mongodb connection is not working currently.
-
 1. Create .env in the same folder as .gitignore
 
 2. Setup your mongodb cluster on https://cloud.mongodb.com/
 
 3. Add the connection uri as DB_STRING in the .env file (place .env in root folder, same level as .gitignore instead of config) (i.e: mongodb+srv://<db_username>:<db_password>@test.mongodb.net/)
 
-4. run `npm install` from the top of this project directory
+4. run `npm install` from the top of this project directory and `npm update` for good measure.
 
 5. run `npm start` to host the server!
 
