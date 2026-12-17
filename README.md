@@ -28,15 +28,17 @@ bcrypt, connect-mongo, dotenv, ejs, express, express-flash, express-session, mon
 
 # Getting setup
 
-1. Setup your mongodb cluster on https://cloud.mongodb.com/
+1. Create .env in the same folder as .gitignore
 
-2. Add the connection uri as DB_STRING in the .env file under the config folder (i.e: mongodb+srv://<db_username>:<db_password>@test.mongodb.net/)
+2. Setup your mongodb cluster on https://cloud.mongodb.com/
 
-3. run `npm install` from the top of this project directory
+3. Add the connection uri as DB_STRING in the .env file (place .env in root folder, same level as .gitignore instead of config) (i.e: mongodb+srv://<db_username>:<db_password>@test.mongodb.net/)
 
-4. run `npm start` to host the server!
+4. run `npm install` from the top of this project directory
 
-5. Visit localhost:2121 in your browser
+5. run `npm start` to host the server!
+
+6. Visit localhost:2121 in your browser
 
 ---
 
