@@ -6,7 +6,7 @@ Currently this is a group project for a few of us in the 100devs academy. If you
 
 ## Workflow
 
-The overview below should help you understand how to work through our project together, but if you have questions don't hesitate to ask quesitons.
+The overview below should help you understand how to work through our project together, but if you have questions don't hesitate to ask.
 
 ### Branches
 
@@ -38,7 +38,7 @@ Here's how I worked through that:
 
 6. git will give you an error about how there isn't an upstream branch if it's the first time and you can copy the code it displays for creating one in the message it gives.
 
-7. Once you have uploaded your branch using git push, you can created a Pull Request on: https://github.com/putzhub/100grocs/pulls
+7. Once you have uploaded your branch using `git push`, you can created a Pull Request on: https://github.com/putzhub/100grocs/pulls
 
 8. Select `dev` as the base branch (first option) and your branch as the second. Give a description about what it fixes and include the issue number in it if there is one, any lessons you want to save for yourself / share with others. Here's mine as an example: https://github.com/putzhub/100grocs/pull/2
 
