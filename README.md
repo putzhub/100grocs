@@ -28,6 +28,8 @@ bcrypt, connect-mongo, dotenv, ejs, express, express-flash, express-session, mon
 
 # Getting setup
 
+WARNING: mongodb connection is not working currently.
+
 1. Create .env in the same folder as .gitignore
 
 2. Setup your mongodb cluster on https://cloud.mongodb.com/
